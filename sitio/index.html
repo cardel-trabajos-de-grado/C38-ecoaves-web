@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoAves</title>
+<meta name="description" content="Catálogo, lecciones y juego sobre las aves de la Laguna de Sonso. Trabajo de grado de Anderson Calderón y Joan Manuel Calderón, Universidad del Valle.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><div class="ancho">
+  <h1>EcoAves</h1>
+  <p class="bajada">Las aves de la Laguna de Sonso, en el Valle del Cauca, y cómo cuidarlas.</p>
+  <p class="credito">Trabajo de grado de <strong>Anderson Calderón Guevara</strong> y <strong>Joan Manuel Calderón Gutiérrez</strong>, Universidad del Valle, sede Tuluá, 2024. Dirigido por Carlos Andrés Delgado Saavedra.</p>
+</div></header>
+<main class="ancho">
+<nav class="fila" aria-label="Secciones"><button type="button" data-vista="aves">Aves</button><button type="button" data-vista="lecciones">Lecciones</button><button type="button" data-vista="habitats">EcoHábitats</button><span id="marca"></span></nav>
+  <section id="aves" aria-label="Aves" hidden>
+    <div id="catalogo"><h2>Aves de la laguna</h2>
+      <p><label>Buscar un ave <input id="buscar" type="search" autocomplete="off"></label> <span id="cuantas" class="suave" role="status"></span></p>
+      <div id="lista"></div></div>
+    <div id="ficha" hidden></div>
+  </section>
+  <section id="lecciones" aria-labelledby="t2" hidden>
+    <h2 id="t2">Lecciones</h2>
+    <p>Cada respuesta correcta da diez puntos. Un cuestionario sin errores da el logro de la lección.</p>
+    <div id="indice"></div><div id="una" class="caja" hidden></div>
+    <p class="fila"><button type="button" id="borrar">Borrar mi avance</button><span id="borrado" role="status"></span></p>
+  </section>
+  <section id="habitats" aria-labelledby="t3" hidden>
+    <h2 id="t3">EcoHábitats</h2>
+    <p id="estado" role="status"></p>
+    <div id="cartas"></div>
+    <p><button type="button" id="otra">Juego nuevo</button></p>
+    <ul id="hallazgos"></ul>
+  </section>
+</main>
+<footer><div class="ancho">
+  <p>Los datos de las aves vienen del plan de manejo de la reserva (CVC y ASOYOTOCO, 2007) y del plan del sitio Ramsar (CVC, 2018). Los dibujos son esquemas y no sirven para identificar especies en campo.</p>
+  <p><a href="https://github.com/cardel-trabajos-de-grado/C38-ecoavesapp-master">Aplicación original</a> · <a href="https://github.com/cardel-trabajos-de-grado/C38-ecoaves-web">Código de esta página</a> · <a href="https://cardel.github.io/proyectos.html">Otros trabajos dirigidos</a></p>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
