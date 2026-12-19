@@ -21,11 +21,12 @@ Catálogo, lecciones y juego sobre las aves de la Laguna de Sonso, en el Valle d
 
 ## De dónde sale el contenido
 
-La aplicación original guardaba las aves, las lecciones y las preguntas en su base de datos, que el repositorio no incluye. De los autores son los títulos de las seis lecciones, los seis ambientes del juego, las reglas de puntos y las descripciones del buitre de ciénaga, el pato colorado y el pato brasilero, con ajustes menores de puntuación y sin la comparación de tamaño del pato colorado.
+La aplicación original guardaba las aves, las lecciones y las preguntas en su base de datos, que el repositorio no incluye. De los autores son los títulos de las seis lecciones, los seis ambientes del juego, las reglas de puntos y las descripciones del buitre de ciénaga, el pato colorado y el pato brasilero, con cambios pequeños de redacción y ortografía, y sin la comparación de tamaño del pato colorado. El nombre científico del pato colorado se corrigió a *Anas cyanoptera*.
 
 Lo demás se escribió para esta página con estas fuentes:
 
-- **Presencia, frecuencia, ambientes y amenaza en el Valle.** CVC y ASOYOTOCO (2007), *Plan de Manejo Ambiental Integral del Humedal Reserva Natural Laguna de Sonso*, anexo 9. La probabilidad de ver cada ave resume el estatus que trae ese listado.
+- **Presencia, frecuencia, ambientes y amenaza en el Valle.** CVC y ASOYOTOCO (2007), *Plan de Manejo Ambiental Integral del Humedal Reserva Natural Laguna de Sonso*, anexo 9 y tabla de especies amenazadas. La probabilidad de ver cada ave resume el estatus de ese listado. La del buitre de ciénaga sale de la sección 7.3.2.4, que describe su disminución.
+- **Ambientes que el listado no trae.** El del pato brasilero viene de la descripción de los autores, y el de la amazilia coliazul, del hábito general de la especie.
 - **Amenaza en Colombia.** Resolución 1912 de 2017, citada en CVC (2018), *Plan de Manejo Ambiental del Complejo de Humedales del Alto Río Cauca Asociado a la Laguna de Sonso*, anexo 3.
 - **Cambios en la laguna.** El mismo plan de 2007.
 
